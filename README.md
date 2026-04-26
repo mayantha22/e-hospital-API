@@ -33,3 +33,12 @@ A RESTful API built with Spring Boot for managing hospital operations including 
 
 ## 📄 API Documentation
 After running the app, visit:
+http://localhost:8080/swagger-ui/index.html
+
+## 🔐 Authentication
+1. Register → `POST /auth/register`
+2. Login → `POST /auth/login` → get JWT token
+3. Add token to `Authorization: Bearer <token>` header
+
+## 👤 Author
+Built by mayantha22 as a learning project
