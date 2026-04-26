@@ -20,6 +20,9 @@ A RESTful API built with Spring Boot for managing hospital operations including 
 - Input validation and proper error responses
 - Pagination and sorting
 
+## 🔍 Search
+-Patients can be searched by disease using GET /patients/search?disease=fever
+
 ## 🚀 How to Run
 1. Clone the repository
 2. Create a PostgreSQL database called `ehospital`
